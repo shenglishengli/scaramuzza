@@ -1,0 +1,7 @@
+plane_params planeParam_dl = {0,0,0,0,0,0,0,0,0};
+plane_params planeParam_ul = {0,0,0,0,0,0,0,0,0};
+FisheyeCameraModelParameters frontCameraParams ={0,0,0,0,0,0,0};
+Z-err ={0,0,0,0,0,0};
+FitErr = -1,offset_x = 0,offset_y = 0,K = 0,Class = 4,Res = FAIL
+L_Overflow = 0,R_Overflow = 0,caliret = -5
+
